@@ -44,7 +44,7 @@ Developer specialized in Game, Mobile, and Web Development.
 
 <div align="center">
 
-> “A late game is only late until it ships. A bad game is bad forever.” – Shigeru Miyamoto
+> “First, solve the problem. Then, write the code.” – John Johnson
 
 </div>
 
@@ -52,6 +52,6 @@ Developer specialized in Game, Mobile, and Web Development.
 
 <div align="center">
 
-*Last updated: 28 November 2026 pukul 12.45 WIB*
+*Last updated: 29 November 2026 pukul 11.54 WIB*
 
 </div>
