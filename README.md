@@ -44,7 +44,7 @@ Developer specialized in Game, Mobile, and Web Development.
 
 <div align="center">
 
-> “The function of good software is to make the complex appear to be simple.” – Grady Booch
+> “First, solve the problem. Then, write the code.” – John Johnson
 
 </div>
 
@@ -52,6 +52,6 @@ Developer specialized in Game, Mobile, and Web Development.
 
 <div align="center">
 
-*Last updated: 17 Desember 2026 pukul 11.07 WIB*
+*Last updated: 18 Desember 2026 pukul 10.29 WIB*
 
 </div>
